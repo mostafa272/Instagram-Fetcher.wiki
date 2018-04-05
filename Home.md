@@ -1,11 +1,15 @@
-Welcome to the Instagram-Fetcher wiki!
-Instagram Fetcher Shows your Instagram recent posts on your Joomla website.
-It enable you to control:
-1)Showing  the number of likes 
-2)Showing the number of comments
-3)Showing the created dates
-4)Showing posts captions
-5)custom captions
-6)some styles for images
-To use this module, first you must provide an access token to your Instagram page.It is an essential parameter for fetching data from Instagram.
+Welcome to the Instagram-Fetcher wiki!  
+
+Instagram Fetcher Shows your Instagram recent posts on your Joomla website.  
+It enables you to control:  
+
+1)Showing  the number of likes   
+2)Showing the number of comments  
+3)Showing the created dates  
+4)Showing posts captions  
+5)custom captions   
+6)some styles for images  
+
+To use this module, first you must provide an access token to your Instagram page.It is an essential parameter for fetching data from Instagram.  
+
 If you like to apply your style to this module, you can go to css folder and edit instagramfetcher.css file. 
