@@ -1,8 +1,8 @@
 How to run Instagram Fetcher?
 After installation of Instagram fetcher, go to modules manager and click on "Instagram fetcher". You will see some options in the basic tab:   
 
-![instagram-fetcher-backend](https://drive.google.com/file/d/16aNXQF3et0az3V9jmNPcDrfTjK4oDI4q/view?usp=sharing)    
-![instagram-fetcher-backend](https://drive.google.com/open?id=1Jx0pojD_bp61XxX-IKoygdCrpcZU0wSY)   
+![Instagram fetcher options](https://user-images.githubusercontent.com/4787449/38412424-9b2ebf0a-399e-11e8-9685-0f320cada376.png)    
+![Instagram fetcher options](https://user-images.githubusercontent.com/4787449/38412441-a471e308-399e-11e8-97fc-a0c2a78b9a8b.png) 
  
 **1) Access Token:** enter access token of your Instagram page in this field. It is a necessary parameter to work this module. 
   
