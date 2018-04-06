@@ -4,13 +4,22 @@ After installation of Instagram fetcher, go to modules manager and click on "Ins
 ***
   
  
-**1) Access Token:** enter access token of your Instagram page in this field. It is a necessary parameter to work this module.   
+**1) Access Token:** enter access token of your Instagram page in this field. It is a necessary parameter to work this module. 
+  
 **2) Count:** number of Instagram posts that you want to show on your website.   
+
 **3) Show likes:** Do you want to show the number of Instagram posts likes?(yes or no)   
-**4) Show comments:** Do you want to show the number of Instagram posts comments?(yes or no)
-**5) Show created date:** Do you want to show created dates of Instagram posts?(yes or no)  
-**6) Show captions:** Do you want to show the captions of Instagram posts?(yes or no)  
+
+**4) Show comments:** Do you want to show the number of Instagram posts comments?(yes or no)    
+
+**5) Show created date:** Do you want to show created dates of Instagram posts?(yes or no)   
+
+**6) Show captions:** Do you want to show the captions of Instagram posts?(yes or no)   
+
 **7) Custom caption:** Sometimes you don't like to show same captions that you wrote for your posts on Instagram. With this field, you can write your custom captions for Instagram posts. You can separate each caption with @#. If you want to use the original captions of  your Instagram posts, leave this field blank.    
-**8) Limit caption words:** The captions of Instagram posts are usually very long. If you like to truncate the captions, enter number of characters that you like to show.   
-**9)Images style:** Main feature of this module is showing the images of Instagram posts. Let's apply some simple effects to images.  
+  
+**8) Limit caption words:** The captions of Instagram posts are usually very long. If you like to truncate the captions, enter number of characters that you like to show.    
+
+**9)Images style:** Main feature of this module is showing the images of Instagram posts. Let's apply some simple effects to images.   
+
 
