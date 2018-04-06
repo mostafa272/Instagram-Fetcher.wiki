@@ -1,4 +1,4 @@
-Here we show output of our work for different image effects. In the first image, showing likes,  comments and created dates was set on 'no'.   
+Here we show output of our work for different image effects. In the first image, showing likes,  comments and created dates were set on 'no'.   
 
 ## **Zoom:**  
 ![test1](https://user-images.githubusercontent.com/4787449/38412455-abf5605a-399e-11e8-8c60-b434ffe63008.png)   
