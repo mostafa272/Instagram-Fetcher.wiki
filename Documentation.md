@@ -21,5 +21,15 @@ After installation of Instagram fetcher, go to modules manager and click on "Ins
 **8) Limit caption words:** The captions of Instagram posts are usually very long. If you like to truncate the captions, enter number of characters that you like to show.    
 
 **9)Images style:** Main feature of this module is showing the images of Instagram posts. Let's apply some simple effects to images.   
+The number of likes, comments and created dates are shown when you hover on images.  
+Now we explain about CSS classes are used in Instagram fetcher module:
+
+**.insta-item:** Use it to style images. (Instagram images are background images of the divs with insta-item class.)   
+**.insta-like:** The class for styling the like divs.  
+**.insta-comment:** The class for styling the like divs.  
+**.insta-createdate:** The class for styling the created date divs.  
+**.insta-caption:** The class for styling the caption divs. 
+.insta-padding: The class for parent div that the image, like, comment, created date divs are placed in it. We used it for styling the images on images hover event.  
+  
 
 
