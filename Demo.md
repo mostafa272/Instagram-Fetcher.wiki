@@ -11,4 +11,10 @@ Here we show output of our work for different image effects. In the first image,
 
 ## **Brightness:**   
 ![test4](https://user-images.githubusercontent.com/4787449/38412508-c272bdfa-399e-11e8-8071-c1f344cbe0ad.png)  
-  
+                                                                
+                                                                             
+## Donate to support us                                      
+                                                                   
+[![Donate with Bitcoin](https://en.cryptobadges.io/badge/small/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)](https://en.cryptobadges.io/donate/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)
+                                                   
+  [![Donate with Bitcoin](https://en.cryptobadges.io/badge/big/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)](https://en.cryptobadges.io/donate/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)
