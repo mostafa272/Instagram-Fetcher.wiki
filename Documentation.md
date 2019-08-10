@@ -30,6 +30,8 @@ Now we explain about CSS classes are used in Instagram fetcher module:
 **.insta-createdate:** The class for styling the created date divs.  
 **.insta-caption:** The class for styling the caption divs. 
 .insta-padding: The class for parent div that the image, like, comment, created date divs are placed in it. We used it for styling the images on images hover event.  
+
+[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O5O311089)
   
 
 
